@@ -1,70 +1,38 @@
-# _general
-
-Features marked as (Cheat feature) are only available in creative mode, or in a dev environment.
-
-### dtoolsCommand
-Enables the /dtools command, used to access various features. Invoke it in-game for additional information. [default: true]
 
 # automation
-
 In addition to these settings, there are some tweaks that are activated via JVM flags:
 
-* -Ddtools.launchWorld=WORLD : Automatically loads the world with the folder name WORLD once the main menu is reached. WORLD can be left blank, in this case the most recently played world will be loaded. Hold down shift when the main menu appears to cancel the automatic loading.
+> * -Ddtools.launchWorld=WORLD : Automatically loads the world with the folder name WORLD once the main menu is reached. WORLD can be left blank, in this case the most recently played world will be loaded. Hold down shift when the main menu appears to cancel the automatic loading.
 
-* -Ddtools.launchMinimized : Launch Minecraft minimized. Only implemented on Windows at the moment.
+> * -Ddtools.launchMinimized : Launch Minecraft minimized. Only implemented on Windows at the moment.
 
-* -Ddtools.launchOnDesktop=NUMBER : Launch Minecraft on the virtual desktop with ordinal NUMBER. Only implemented on Linux at the moment. xprop has to be installed for it to work. Only tested on Openbox.
-
-### autoLoadDingOnWorldEntry
-Ding once auto-loaded world is loaded. [default: true]
-
-### autoLoadPauseOnWorldEntry
-Pause some ticks after auto-loaded world is loaded.\nDelaying the pausing can be useful because some initialization like chunk updates won't happen while the game is paused. [default: true]
-
-### autoLoadPauseWaitLength
-How many ticks to wait before pausing an auto-loaded world. [range: 0 ~ 2147483647, default: 20]
-
-### freezeInputKey
-Press F to freeze input.
-
-(Cheat feature) [default: false]
+> * -Ddtools.launchOnDesktop=NUMBER : Launch Minecraft on the virtual desktop with ordinal NUMBER. Only implemented on Linux at the moment. xprop has to be installed for it to work. Only tested on Openbox.
+* **autoLoadDingOnWorldEntry**<br>Ding once auto-loaded world is loaded. [default: true]
+* **autoLoadPauseOnWorldEntry**<br>Pause some ticks after auto-loaded world is loaded.<br>Delaying the pausing can be useful because some initialization like chunk updates won't happen while the game is paused. [default: true]
+* **autoLoadPauseWaitLength**<br>How many ticks to wait before pausing an auto-loaded world. [range: 0 ~ 2147483647, default: 20]
+* **freezeInputKey**<br>Press F to freeze input.<br>(Cheat feature) [default: false]
 
 # debug
 
-### crasher
-Enables debug feature that crashes the game when pressing certain key combinations. [default: false]
-
-### positionDeltaPrint
-Print change in XYZ coordinates every tick [default: false]
-
-### wireframe
-Render world in wireframe mode. Toggle using /dtools wireframe.
-
-(Cheat feature) [default: false]
-
-### wireframeStartEnabled
-Enable wireframe at startup [default: false]
+* **crasher**<br>Enables debug feature that crashes the game when pressing certain key combinations. [default: false]
+* **dumpSpawnTables**<br>Adds a command to dump mob spawn tables [default: true]
+* **logClassLoading**<br>Log class loading. Useful for determining the cause of 'mixin was loaded too early' issues. (You should always try adding Mixingasm first though.) [default: false]
+* **logScreenshotPosition**<br>Writes the camera coordinates and world seed of each screenshot into `.minecraft/dtools/wherewasi/<world_name>.hjson` [default: false]
+* **positionDeltaPrint**<br>Print change in XYZ coordinates every tick [default: false]
+* **wireframe**<br>Render world in wireframe mode. Toggle using /dtools wireframe.<br>(Cheat feature) [default: false]
+* **wireframeStartEnabled**<br>Enable wireframe at startup [default: false]
 
 # profiling
 
-### extraRamInfo
-Show extra RAM info in F3 overlay. [default: false]
+* **extraRamInfo**<br>Show extra RAM info in F3 overlay. [default: false]
+* **forgeBarProfiler**<br>Creates a report of how long each step of startup loading took in ./dtools/out/fml_bar_profiler.csv. [default: false]
+* **frameProfilerHooks**<br>Insert hooks that lets the frame profiler profile various parts of frame rendering. If this is disabled, the frame profiler will only be able to show very limited information. [default: false]
+* **frameProfilerPrint**<br>Print render tick times to log periodically. [default: false]
+* **frameProfilerStartEnabled**<br>Automatically start frame profiler as soon as the game starts. [default: false]
+* **methodProfilerMethods**<br>Comma-separated list of methods to profile. The results will be written to ./dtools/out/profiler-&lt;timestamp>.csv. Currently only the call count is measured. Method names have the syntax of `<canonical class name>.<method name>`, like `some.package.SomeClass.method`. [default: ]
+* **serverRunTimePrinter**<br>Prints server run time. [default: false]
 
-### forgeBarProfiler
-Creates a report of how long each step of startup loading took in ./dtools/out/fml_bar_profiler.csv. [default: false]
+# tweaks
 
-### frameProfilerHooks
-Insert hooks that lets the frame profiler profile various parts of frame rendering. If this is disabled, the frame profiler will only be able to show very limited information. [default: false]
-
-### frameProfilerPrint
-Print render tick times to log periodically. [default: false]
-
-### frameProfilerStartEnabled
-Automatically start frame profiler as soon as the game starts. [default: false]
-
-### methodProfilerMethods
-Comma-separated list of methods to profile. The results will be written to ./dtools/out/profiler-&lt;timestamp>.csv. Currently only the call count is measured. Method names have the syntax of `<canonical class name>.<method name>`, like `some.package.SomeClass.method`. [default: ]
-
-### serverRunTimePrinter
-Prints server run time. [default: false]
-
+* **thaumcraft**<br>
+    * **unlockAllAspects**<br>Show aspects for all items without having to scan them if player is in creative mode. [default: true]
