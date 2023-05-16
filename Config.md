@@ -34,5 +34,6 @@ In addition to these settings, there are some tweaks that are activated via JVM 
 
 # tweaks
 
+* **sprintFlying**<br>Increase fly speed while sprinting. From Et Futurum Requiem.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
 * **thaumcraft**<br>
     * **unlockAllAspects**<br>Show aspects for all items without having to scan them if player is in creative mode. [default: true]
