@@ -34,6 +34,10 @@ In addition to these settings, there are some tweaks that are activated via JVM 
 
 # tweaks
 
+* **devWorldSetup**<br>Adds a button to the world creation GUI for convenient setup of test worlds. [default: true]
+* **doWeatherCycle**<br>Backports the doWeatherCycle game rule. From Et Futurum Requiem.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
+* **gamemodeSwitcher**<br>Switch gamemode between survival and creative when pressing F3+F4.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
 * **sprintFlying**<br>Increase fly speed while sprinting. From Et Futurum Requiem.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
+* **worldDeleter**<br>Adds keyboard combinations to quickly delete worlds: Pressing Alt+D in the world selection GUI will delete only the world region data, Shift+D will delete the world completely forever (a long time!) [default: false]
 * **thaumcraft**<br>
     * **unlockAllAspects**<br>Show aspects for all items without having to scan them if player is in creative mode. [default: true]
