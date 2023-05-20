@@ -34,7 +34,7 @@ In addition to these settings, there are some tweaks that are activated via JVM 
 
 # tweaks
 
-* **devWorldSetup**<br>Adds a button to the world creation GUI for convenient setup of test worlds. [default: true]
+* **devWorldSetup**<br>Adds a button to the world creation GUI for convenient setup of test worlds. This can be customized in `devsetup.ini`. [default: true]
 * **doWeatherCycle**<br>Backports the doWeatherCycle game rule. From Et Futurum Requiem.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
 * **gamemodeSwitcher**<br>Switch gamemode between survival and creative when pressing F3+F4.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
 * **sprintFlying**<br>Increase fly speed while sprinting. From Et Futurum Requiem.<br>Compatibility note: Will be disabled if Et Futurum Requiem is present. [default: true]
